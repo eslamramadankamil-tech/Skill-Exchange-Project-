@@ -53,9 +53,7 @@ public class SkillsExchange {
         session.completeSession();
 
         // 7. Rating
-        Rating rating = new Rating(
-                1, ahmed, omar, session, 5, "Excellent experience!"
-        );
+        Rating rating = new Rating( 1, ahmed, omar, session, 5, "Excellent experience!");
 
         ArrayList<Rating> ratings = new ArrayList<>();
 
@@ -63,10 +61,7 @@ public class SkillsExchange {
         rating.displayRating();
 
         // Calculate Average Rating
-        System.out.println(
-                "Omar's Average Rating: " +
-                Rating.calculateAverageRating(ratings, omar)
-        );
+        System.out.println("Omar's Average Rating: " + Rating.calculateAverageRating(ratings, omar));
 
          
     }
