@@ -17,7 +17,14 @@ public class MatchingSystem {
     private User searchedUser; // the user the last search was for
 
     public void addUser(User user) {
-        if (!users.contains(user)) users.add(user);
+        for (User u : users) {
+        if (u.getUserId() == user.getUserId()) {
+            System.out.println("Error: User ID already exists!");
+            return;
+        }
+    }
+            
+            users.add(user);
     }
 
     // true if user2 can teach something user1 wants to learn
