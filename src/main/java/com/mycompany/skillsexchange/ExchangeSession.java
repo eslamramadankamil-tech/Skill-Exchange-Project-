@@ -20,7 +20,7 @@ public class ExchangeSession {
         this.request = request;
         this.status = "Not Created";
         this.sessionDate = "Not Set";
-        createSession();
+        
     }
 
     public void createSession() {
