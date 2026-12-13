@@ -20,17 +20,17 @@ public class SkillsExchange {
 
         // 2. Create Skills
         TechnicalSkill java = new TechnicalSkill(101, "Java");
-        PersonalSkill photoshop = new PersonalSkill(102, "Photoshop");
+        PersonalSkill Communication = new PersonalSkill(102, "Communication");
 
         java.addSkill();
-        photoshop.addSkill();
+        Communication.addSkill();
 
         // 3. Assign Skills to Users
         ahmed.addLearningSkill(java);
-        ahmed.addTeachingSkill(photoshop);
+        ahmed.addTeachingSkill(Communication);
 
         omar.addTeachingSkill(java);
-        omar.addLearningSkill(photoshop);
+        omar.addLearningSkill(Communication);
 
         // 4. Matching System
         MatchingSystem matching = new MatchingSystem();
