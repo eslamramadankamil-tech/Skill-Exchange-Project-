@@ -86,8 +86,8 @@ public void displayRating() {
 
     System.out.println("===== Rating Profile =====");
     System.out.println("Rating ID: " + ratingId);
-    System.out.println("Reviewer: " + reviewer);
-    System.out.println("Reviewee: " + reviewee);
+    System.out.println("Reviewer: " + reviewer.getName());
+    System.out.println("Reviewee: " + reviewee.getName());
     System.out.println("Score: " + score);
     System.out.println("Review: " + review);
 
