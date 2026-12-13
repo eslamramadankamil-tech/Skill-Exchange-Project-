@@ -19,7 +19,7 @@ public class ExchangeRequest {
         this.requestId = requestId;
         this.sender = sender;
         this.receiver = receiver;
-        sendRequest();
+        
     }
 
     public void sendRequest() {
